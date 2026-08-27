@@ -44,8 +44,12 @@ public class Main {
             return -1; // Доставки нет
         }
         int days = 1; // первые 20 км — 1 день
-        if (deliveryDistance > 20) days++;
-        if (deliveryDistance > 60) days++;
+        if (deliveryDistance > 20) {
+            days++;
+        }
+        if (deliveryDistance > 60) {
+            days++;
+        }
         return days;
     }
 }
